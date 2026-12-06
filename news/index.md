@@ -9,7 +9,7 @@ nav:
 <div class="text-img">
 
   <div class="image">
-    <img src="/news/images/202611_COLLAGE_v2.jpg" alt="November 2026 lab collage">
+    <img src="/news/images/202611_COLLAGE.jpg" alt="November 2026 lab collage">
   </div>
 
   <div class="text">
