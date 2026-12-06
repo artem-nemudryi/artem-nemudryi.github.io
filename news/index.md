@@ -24,18 +24,13 @@ nav:
 <div class="text-img">
 
   <div class="image">
-    <div class="tenor-gif-embed"
-         data-postid="22346803"
-         data-share-method="host"
-         data-aspect-ratio="1.33333"
-         data-width="100%">
-      <a href="https://tenor.com/view/oakley-sciencedog-oakleyscience-gif-22346803">
-        Oakley Sciencedog GIF
-      </a>
-      from
-      <a href="https://tenor.com/search/oakley-gifs">
-        Oakley GIFs
-      </a>
+    <a href="https://tenor.com/view/oakley-sciencedog-oakleyscience-gif-22346803">
+      <img src="https://media1.tenor.com/m/b6vXi-LxP50AAAAd/oakley-sciencedog.gif"
+           alt="Oakley Sciencedog GIF" loading="lazy" style="width: 100%; height: auto;">
+    </a>
+    <div style="font-size: 0.8em;">
+      <a href="https://tenor.com/view/oakley-sciencedog-oakleyscience-gif-22346803">Oakley Sciencedog GIF</a>
+      from <a href="https://tenor.com/search/oakley-gifs">Oakley GIFs</a>
     </div>
   </div>
 
@@ -256,4 +251,3 @@ The Nemudryi Lab officially launches!
   
 </div>
 
-<script type="text/javascript" async src="https://tenor.com/embed.js"></script>
