@@ -5,6 +5,21 @@ nav:
   tooltip: What's good
 ---
 
+**November 2026**
+<div class="text-img">
+
+  <div class="image">
+    <img src="/news/images/202611_COLLAGE.jpg" alt="November 2026 lab collage">
+  </div>
+
+  <div class="text">
+    The lab turned two, Veronica passed her qualifying exam, and the team traded pipettes for clay at a pottery class.
+  </div>
+
+</div>
+
+<hr>
+
 **September 2026**
 <div class="text-img">
 
