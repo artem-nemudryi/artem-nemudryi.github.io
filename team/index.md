@@ -20,7 +20,7 @@ nav:
 {% include list.html data="members" component="portrait" filters="role: intern" %}
 <hr>
 <span style="text-decoration: underline;">**Past members**</span><br>
-**Godfred Annor, PhD**, postdoctoral researcher, September – December 2026<br>
+**Godfred Annor, PhD**, September – December 2026<br>
 **Camden Lerner**, undergraduate student, October 2025 – April 2026 (Current - graduate student at Columbia University)<br>
 **Jarret Revels**, Santa Fe College Intern, Fall 2025<br>
 **Samuel Schweitzer**, undergraduate student, October 2024 – December 2025<br>
