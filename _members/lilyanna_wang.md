@@ -1,7 +1,7 @@
 ---
 name: Lilyanna 'Lily' Wang
 image: member_headshots/lilyanna_wang.jpg
-fun_image: member_headshots/lilyanna_wang_fun.png
+fun_image: member_headshots/lilyanna_wang_fun.jpg
 role: undergrad_usp
 aliases:
   - Lilyanna Wang
