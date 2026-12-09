@@ -6,7 +6,7 @@ nav:
 ---
 
 <section class="home-hero">
-  <img src="/news/images/2026_lab_photo_v2.jpg" alt="Nemudryi lab photo">
+  <img src="/news/images/2026_lab_photo_v3.jpg" alt="Nemudryi lab photo">
 </section>
 
 <section class="home-intro">
